@@ -1,0 +1,11 @@
+newmtl post
+Kd 0.17 0.08 0.03
+Pr 0.9
+
+newmtl board
+Kd 0.55 0.3 0.12
+Pr 0.8
+
+newmtl arrow
+Kd 0.95 0.9 0.75
+Pr 0.7

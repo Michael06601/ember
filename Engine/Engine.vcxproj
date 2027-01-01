@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{6B0E6A51-2C0B-4C57-9B5E-0A7C4B1D1002}</ProjectGuid>
+    <RootNamespace>Engine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <WholeProgramOptimization Condition="'$(Configuration)'=='Release'">true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\Common.props" />
+  
+  <ItemGroup>
+    <ClCompile Include="Ember\Assets.cpp" />
+    <ClCompile Include="Ember\Files.cpp" />
+    <ClCompile Include="Ember\Gltf.cpp" />
+    <ClCompile Include="Ember\Image.cpp" />
+    <ClCompile Include="Ember\Json.cpp" />
+    <ClCompile Include="Ember\Obj.cpp" />
+    <ClCompile Include="Ember\SoundFile.cpp" />
+    <ClInclude Include="Ember\Assets.h" />
+    <ClInclude Include="Ember\Files.h" />
+    <ClInclude Include="Ember\Image.h" />
+    <ClInclude Include="Ember\Json.h" />
+    <ClInclude Include="Ember\Material.h" />
+    <ClInclude Include="Ember\ModelFile.h" />
+    <ClInclude Include="Ember\SoundFile.h" />
+    <ClCompile Include="Ember\Audio.cpp" />
+    <ClCompile Include="Ember\Engine.cpp" />
+    <ClCompile Include="Ember\Log.cpp" />
+    <ClCompile Include="Ember\Physics.cpp" />
+    <ClCompile Include="Ember\Renderer.cpp" />
+    <ClCompile Include="Ember\Scene.cpp" />
+    <ClCompile Include="Ember\Shapes.cpp" />
+    <ClCompile Include="Ember\Window.cpp" />
+    <ClInclude Include="Ember\Audio.h" />
+    <ClInclude Include="Ember\Ember.h" />
+    <ClInclude Include="Ember\Engine.h" />
+    <ClInclude Include="Ember\Input.h" />
+    <ClInclude Include="Ember\Log.h" />
+    <ClInclude Include="Ember\Math.h" />
+    <ClInclude Include="Ember\Particles.h" />
+    <ClInclude Include="Ember\Physics.h" />
+    <ClInclude Include="Ember\Renderer.h" />
+    <ClInclude Include="Ember\Scene.h" />
+    <ClInclude Include="Ember\Shapes.h" />
+    <ClInclude Include="Ember\Window.h" />
+    <None Include="shaders\common.hlsli" />
+    <None Include="shaders\scene.hlsl" />
+    <None Include="shaders\sky.hlsl" />
+    <None Include="shaders\post.hlsl" />
+    <None Include="shaders\ui.hlsl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
